@@ -4,7 +4,7 @@
 # Project Name : Intelligent Document Question Answering System
 #                using RAG and Large Language Models
 #
-# Author       : Piyush Manohar Khairnar
+# Author       : Shreya Siddharth Sasane
 # Date         : 09/05/2026
 #
 # Description  :
@@ -28,7 +28,7 @@ from sentence_transformers import SentenceTransformer
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : extract_text_from_pdf
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Extracts readable text from uploaded PDF file.
 # Input         : Uploaded PDF file object
@@ -56,7 +56,7 @@ def extract_text_from_pdf(pdf_file):
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : split_text_into_chunks
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Splits large PDF text into smaller overlapping chunks.
 # Input         : Text, chunk size, overlap size
@@ -82,7 +82,7 @@ def split_text_into_chunks(text, chunk_size=500, overlap=100):
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : load_embedding_model
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Loads Sentence Transformer model only once.
 # Input         : None
@@ -97,7 +97,7 @@ def load_embedding_model():
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : create_vector_database
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Converts chunks into embeddings and stores them in FAISS.
 # Input         : Text chunks and embedding model
@@ -121,7 +121,7 @@ def create_vector_database(chunks, embedding_model):
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : search_relevant_chunks
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Retrieves top matching PDF chunks for user question.
 # Input         : Question, chunks, FAISS index, embedding model, top_k
@@ -147,7 +147,7 @@ def search_relevant_chunks(question, chunks, index, embedding_model, top_k=3):
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : ask_llm
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Sends context and question to local LLM using Ollama.
 # Input         : User question and retrieved context
@@ -204,7 +204,7 @@ Answer:
 # =========================================================
 #              Marvellous Infosystems
 # Function Name : show_project_flow
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # Description   : Displays RAG project flow on Streamlit UI.
 # Input         : None
@@ -244,7 +244,7 @@ def show_project_flow():
 # =========================================================
 #              Marvellous Infosystems
 # Streamlit Web Application
-# Author        : Piyush Manohar Khairnar
+# Author        : Shreya Siddharth Sasane
 # Date          : 09/05/2026
 # =========================================================
 
